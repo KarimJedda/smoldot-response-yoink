@@ -1,0 +1,12 @@
+{
+  "name": "smoldot-shared-chain-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node --experimental-vm-modules repro.mjs"
+  },
+  "dependencies": {
+    "polkadot-api": "1.23.3",
+    "smoldot": "2.0.40"
+  }
+}
