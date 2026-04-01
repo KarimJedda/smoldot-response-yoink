@@ -23,17 +23,8 @@ import { fileURLToPath } from "url";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 // ── Load chain specs from the repo ────────────────────────────
-const relaySpec = readFileSync(
-  resolve(__dirname, "../packages/resolver/src/chain-specs/paseo.json"),
-  "utf-8",
-);
-const assetHubSpec = readFileSync(
-  resolve(
-    __dirname,
-    "../packages/resolver/src/chain-specs/asset-hub-paseo.json",
-  ),
-  "utf-8",
-);
+const relaySpec = readFileSync(resolve(__dirname, "paseo.json"), "utf-8");
+const assetHubSpec = readFileSync(resolve(__dirname, "asset-hub-paseo.json"), "utf-8");
 
 console.log("Starting smoldot...");
 const smoldot = start({ maxLogLevel: 1 });
